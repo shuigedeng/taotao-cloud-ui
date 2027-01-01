@@ -10,9 +10,9 @@ on:
 
   workflow_dispatch:
 
-#defaults:
-#  run:
-#    working-directory: taotao-cloud-admin-vue3
+    #defaults:
+    #  run:
+    #    working-directory: taotao-cloud-admin-vue3
 
 jobs:
   assemble:
@@ -24,7 +24,7 @@ jobs:
 
       # https://github.com/marketplace/actions/setup-node-js-environment
       - name: Use Node.js 26
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: 26
 
@@ -103,7 +103,6 @@ jobs:
                   "content": "taotao github action [taotao-cloud-sys] publish docker image success"
               }
             }
-
 
       - name: build failure
         if: ${{ failure() }}
