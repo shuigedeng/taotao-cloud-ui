@@ -1,6 +1,6 @@
 {
   "name": "@taotaocloud/taotao-cloud-screen-vue3",
-  "version": "2027.01.0",
+  "version": "2027.02.0",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
